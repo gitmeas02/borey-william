@@ -92,7 +92,7 @@ export function Footer({ onNavigate }: FooterProps) {
         <div className="footer-bottom">
           <p className="fine footer-disclaimer">
             All photographs show completed Borey Williams homes and facilities.
-            Prices in USD as of June 2026, excluding VAT, subject to change.
+            Prices in USD as of December 2026, excluding VAT, subject to change.
             Foreign ownership is via a registered trust under Cambodia&apos;s
             2019 Trust Law. General information only, not legal, tax, or
             financial advice.

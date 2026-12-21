@@ -118,7 +118,7 @@ export default function App() {
       document.title = `${villa?.name ?? 'Villa'} | Borey Williams`;
     } else {
       document.title =
-        'Designed Villas in Phnom Penh from $91,500 | Borey Williams';
+        'Designed Villas in Phnom Penh from $110,000 | Borey Williams';
     }
   }, [route]);
 

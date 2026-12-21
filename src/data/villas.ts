@@ -54,7 +54,7 @@ export const VILLAS: VillaData[] = [
     lotDimensions: '(15 x 20 m)',
     bedrooms: 4,
     bathrooms: 5,
-    price: '$224,000',
+    price: '$235,500',
     cardImage: {
       src: '/_astro/legacy-villa-card.webp',
       alt: 'Legacy Villa exterior, photo 1',
@@ -236,7 +236,7 @@ export const VILLAS: VillaData[] = [
     lotDimensions: '(10 x 20 m)',
     bedrooms: 3,
     bathrooms: 4,
-    price: '$246,000',
+    price: '$245,500',
     cardImage: {
       src: '/_astro/sky-villa-exterior-01.webp',
       alt: 'Sky Villa exterior, photo 1',
@@ -408,7 +408,7 @@ export const VILLAS: VillaData[] = [
     lotDimensions: '(20 x 20 m)',
     bedrooms: 4,
     bathrooms: 4,
-    price: '$418,000',
+    price: '$418,500',
     cardImage: {
       src: '/_astro/oasis-villa-exterior-01.webp',
       alt: 'Oasis Villa exterior, photo 1',
@@ -1137,7 +1137,7 @@ export const VILLAS: VillaData[] = [
     lotDimensions: '(12 x 14 m)',
     bedrooms: 2,
     bathrooms: 2,
-    price: '$91,500',
+    price: '$110,000',
     cardImage: {
       src: '/_astro/jasmine-villa-exterior-01.jpg',
       alt: 'Jasmine Villa exterior at dusk at Borey Williams',

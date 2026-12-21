@@ -36,7 +36,7 @@ export const WHY_REASONS = [
   {
     num: '03',
     title: 'Your money goes further.',
-    body: 'A 4-bedroom, 5-bathroom villa starts at $224,000—far more space than Phuket, Bali, or home.',
+    body: 'A 4-bedroom, 5-bathroom villa starts at $235,500—far more space than Phuket, Bali, or home.',
   },
   {
     num: '04',

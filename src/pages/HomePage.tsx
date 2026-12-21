@@ -25,7 +25,7 @@ export function HomePage({ onNavigate, onOpenLightbox }: HomePageProps) {
     <>
       <main id="main">
         <Hero onNavigate={onNavigate} />
-        <Intro />
+         <Intro />
         <Villas onOpenLightbox={onOpenLightbox} onNavigate={onNavigate} />
         <Film onNavigate={onNavigate} />
         <Community onOpenLightbox={onOpenLightbox} />
